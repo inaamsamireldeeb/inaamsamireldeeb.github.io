@@ -2,9 +2,13 @@
   var html=document.documentElement,btn=document.getElementById('lang');
   function set(l){
     html.lang=l;html.dir=l==='ar'?'rtl':'ltr';
-    document.querySelectorAll('[data-'+l+']').forEach(function(e){e.textContent=e.getAttribute('data-'+l);});
+    document.querySelectorAll('[data-'+l+']').forEach(function(e){
+      var t=e.getAttribute('data-'+l);
+      e.textContent=t;
+      if(t.indexOf('El-Deeb')>-1){e.innerHTML=t.split('El-Deeb').join('<span style="white-space:nowrap">El-Deeb</span>');}
+    });
     btn.textContent=l==='ar'?'EN':'AR';
-    document.title=l==='ar'?'إنعام سمير الديب | محامية':'Inaam Samir El-deeb | Lawyer';
+    document.title=l==='ar'?'إنعام سمير الديب | محامية':'Inaam Samir El-Deeb | Lawyer';
   }
   btn.addEventListener('click',function(){set(html.lang==='ar'?'en':'ar');});
   document.getElementById('send').addEventListener('click',function(){
