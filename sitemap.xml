@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://inaamsamireldeeb.com/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/"/>
+  </url>
+  <url>
+    <loc>https://inaamsamireldeeb.com/en/</loc>
+    <lastmod>2026-12-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/"/>
+  </url>
+</urlset>
