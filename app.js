@@ -1,9 +1,9 @@
 (function(){
   var html=document.documentElement, btn=document.getElementById('lang');
   var AR_TITLE='إنعام سمير الديب | محامية شركات وعقود';
-  var EN_TITLE='Inaam Samir El-Deeb | Corporate and contracts lawyer';
+  var EN_TITLE='Inaam Samir El-Deeb | Corporate & Commercial Lawyer';
   var AR_DESC='إنعام سمير الديب، محامية شركات وعقود: تأسيس الشركات وتعديلها وتصفيتها، العقود التجارية بالعربية والإنجليزية، والامتثال القانوني.';
-  var EN_DESC='Inaam Samir El-Deeb, corporate and contracts lawyer: company formation, amendments, governance and liquidation, commercial contracts in Arabic and English, and legal compliance.';
+  var EN_DESC='Inaam Samir El-Deeb, corporate & commercial lawyer: company formation, amendments, governance and liquidation, commercial contracts in Arabic and English, and legal compliance.';
   function set(l){
     html.lang=l;html.dir=l==='ar'?'rtl':'ltr';
     document.querySelectorAll('[data-'+l+']').forEach(function(e){
