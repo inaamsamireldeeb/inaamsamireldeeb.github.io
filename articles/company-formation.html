@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-title-ar="تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده | إنعام سمير الديب" data-title-en="Incorporating a Company: What Is Settled Before Signing and Cannot Be Repaired After | Inaam Samir El-Deeb">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -29,8 +29,8 @@
 .art-hero .wrap{position:relative;z-index:2}
 .art-hero .kicker{color:var(--gold);margin:0 0 18px}
 .art-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.45;margin:0;max-width:24em;color:#fff}
-.art-lang{font-size:12.5px;color:#93a4c4;margin:20px 0 0;direction:ltr;text-align:start;letter-spacing:.02em}
 .art{max-width:760px;margin:0 auto;padding:60px 0 40px}
+.art-body[hidden]{display:none}
 .art p{font-size:17.5px;line-height:2;color:#2b3446;margin:0 0 24px}
 .art p:first-child{font-size:19px;color:var(--ink)}
 .art h2{font-size:23px;line-height:1.5;color:var(--navy);margin:46px 0 14px;max-width:none}
@@ -42,23 +42,24 @@
 </head>
 <body>
 <header class="top">
-  <a class="brand" href="../index.html"><span class="mono">ISD</span><span>إنعام سمير الديب</span></a>
+  <a class="brand" href="../index.html" data-home><span class="mono">ISD</span><span data-ar="إنعام سمير الديب" data-en="Inaam Samir El-Deeb">إنعام سمير الديب</span></a>
   <nav>
-    <a href="../index.html">الرئيسية</a>
-    <a href="../index.html#areas">مجالات العمل</a>
-    <a href="../index.html#contact">تواصل</a>
+    <a href="../index.html" data-home><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a>
+    <a href="../index.html#areas"><span data-ar="مجالات العمل" data-en="Practice areas">مجالات العمل</span></a>
+    <a href="../index.html#contact"><span data-ar="تواصل" data-en="Contact">تواصل</span></a>
   </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
 </header>
 <div class="art-hero">
   <div class="wrap">
-    <p class="kicker">مقالات</p>
-    <h1>تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده</h1>
-    <p class="art-lang">This article is in Arabic.</p>
+    <p class="kicker" data-ar="مقالات" data-en="Articles">مقالات</p>
+    <h1 data-ar="تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده" data-en="Incorporating a Company: What Is Settled Before Signing and Cannot Be Repaired After">تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده</h1>
   </div>
 </div>
 <main>
   <div class="wrap">
     <article class="art">
+      <div class="art-body" lang="ar" dir="rtl">
       <p>تأسيس الشركة ليس ورقة تُملأ في يوم، بل أول مرة تُكتب فيها قرارات الشركة: من يملك، ومن يقرر، ومن يوقّع، وما تعمل فيه. وخطؤها لا يظهر عند التوقيع، بل في أول نزاع أو أول تمويل أو أول شريك يريد الخروج.</p>
       <h2>الشكل القانوني</h2>
       <p>القانون المصري يعطي أربعة أشكال: مساهمة، وتوصية بالأسهم، وذات مسؤولية محدودة، وشخص واحد. والشكل يحدد المسؤولية، وقواعد رأس المال، ومن يدير ومن يوافق على ماذا، وكيف تنتقل الحصص، وهل تُطرح أسهم للاكتتاب. المساهمة تصلح لمن سيضم مستثمرين ويحتاج أسهمًا قابلة للتداول؛ وذات المسؤولية المحدودة لشركة يريد أصحابها إدارة مباشرة وحصصًا محمية من الدخول المفاجئ. والمسؤولية المحدودة ليست حصانة: ضمان شخصي، أو غش، أو بيانات غير صحيحة، أو خطأ مستقل عن صفة الشريك، كلها تُسأل بها الذمة الخاصة.</p>
@@ -78,13 +79,57 @@
       <h2>ما بعد التأسيس</h2>
       <p>الاسم التجاري لا يحمي العلامة؛ تسجيلها إجراء مستقل. والشركة التي لا تحفظ ملفها تدفع ثمن ذلك عند أول تعديل أو نزاع أو فحص من جهة تمويل. والشركات القائمة مطالبة بعد التعديلات الأخيرة بتوفيق أوضاعها وعقودها خلال سنة.</p>
       <p>التأسيس سريع ورخيص نسبيًا، ولهذا يُستهان به. وهو العقد الأول للشركة مع نفسها، وما لا يُكتب فيه يُتفاوض عليه لاحقًا في أسوأ الظروف.</p>
-      <p class="back"><a href="../index.html">العودة إلى الرئيسية</a></p>
+      </div>
+      <div class="art-body" lang="en" dir="ltr" hidden>
+      <p>Incorporating a company is not a form filled in one day. It is the first time the company's decisions are written down: who owns it, who decides, who signs, and what it does. After signature those decisions work quietly, and their errors surface in the first dispute, the first funding round, or the first partner who wants out.</p>
+      <h2>The legal form</h2>
+      <p>Egyptian law offers four forms: joint stock, partnership limited by shares, limited liability, and single-person. The form is not a template. It fixes liability, the capital rules, who manages and who approves what, how shares transfer, and whether shares may be offered publicly. A joint stock company suits an owner bringing in investors who need tradable shares and clear governance; a limited liability company suits a smaller business run directly by its owners, with shares protected from unexpected entrants.</p>
+      <p>Limited liability is not immunity. A partner or manager can be pursued personally over a guarantee he signed, fraud, incorrect data submitted, or a fault independent of his status. The limit protects against the company's debts, not its owner's conduct.</p>
+      <h2>The number of partners</h2>
+      <p>A joint stock company needs three founders; the other forms need two. This is not only a condition at formation. If the number falls below the quorum, the company is dissolved by operation of law unless it restores the number or converts to a single-person company within six months, and the remaining partner is liable for its obligations with all his assets during that period. Do not incorporate with a partner who is about to leave, and do not use a nominal share to make up the number.</p>
+      <h2>Capital and shares</h2>
+      <p>A limited liability company has no general statutory minimum capital; the partners set it, unless the activity imposes one. That is not freedom in payment: cash shares are distributed in the articles and paid in full at formation. The company is exempt from the bank certificate required of a joint stock company, and the absence of a certificate does not remove the obligation; the proof is called for when capital is increased, or when partners or a creditor fall out.</p>
+      <p>A contribution in kind is set out in detail: its type, value, the price the other partners accepted, the contributor's name, the share he takes in return, and an expert's report. The contributor answers to third parties for the valuation; if it proves overstated, the difference is paid in cash, and the others are jointly liable unless they prove they did not know.</p>
+      <p>In a joint stock company the issued capital is not less than two hundred and fifty thousand pounds as a general rule, ten per cent paid at formation, twenty-five per cent within three months, and the full amount within five years, subject to activities whose own law sets a higher paid-up minimum. A single-person company needs at least one thousand pounds, deposited in full.</p>
+      <h2>The purposes clause</h2>
+      <p>The purpose is not a line in a form. It decides the prior approvals needed, the licences required after formation, the tax treatment, and what the company can sign before a bank or a government body. Too narrow, and a lawful activity stops at the first contract; too broad, and the file stops before it starts. Changing the original purpose is not purely internal: the extraordinary assembly may change it only for reasons approved by the authority, while adding complementary or related purposes is within its power.</p>
+      <h2>Who signs, and within what limits</h2>
+      <p>The practical question is not who the manager is, but who signs, up to what amount, and before which body. Restrictions in the articles are not necessarily known to the party dealing with the company, and the person signing in its name can bind it beyond what was agreed internally. Write the limits where they are seen: in the contract, in the commercial register, in the bank mandate, and in every large contract.</p>
+      <h2>The file</h2>
+      <p>The usual file gathers a name availability certificate, valid identification, powers of attorney where an agent forms the company, an auditors' register extract confirming the auditor, the certifying lawyer's Bar card, the name of the company's legal counsel, investor forms for foreign founders, the authority's approval for regulated activities, bank and clearing certificates for a joint stock company, and a valuation report for contributions in kind. An electronic signature from a licensed provider is part of the file.</p>
+      <h2>The route, and the objection window</h2>
+      <p>Incorporation runs through the electronic portal: an account, the choice of form, the company data and documents, a single payment, the electronic signature on the articles, and electronic notarisation. The authority then completes the Bar endorsement, chamber membership, commercial register entry, tax card and insurance file. The published service time is one working day from a complete file, which is the service's time, not the time needed to prepare it.</p>
+      <p>More importantly, incorporation now proceeds by notification. The authority may object within ten days, by reasoned decision, on three grounds: the articles conflicting with the mandatory data or the law, a purpose contrary to law or public order, or a founder lacking capacity. The company then has fifteen days to remove the grounds or appeal to the Minister, failing which its registration is struck and its legal personality ends. One clause conflicting with the mandatory data can undo a company that has already started trading.</p>
+      <h2>After incorporation</h2>
+      <p>The trade name does not protect the brand; registering the trademark is a separate step. A company without its own file of contracts, minutes, delegations and partner records pays for it at the first amendment, the first dispute, or the first review by a funder. Existing companies must bring their articles into line within a year of the recent amendments.</p>
+      <p>Incorporation is quick and relatively cheap, which is why it is taken lightly. It is the company's first contract with itself, and whatever is left out will be negotiated later, in the worst circumstances.</p>
+      </div>
+      <p class="back"><a href="../index.html" data-home data-ar="العودة إلى الرئيسية" data-en="Back to the home page">العودة إلى الرئيسية</a></p>
     </article>
   </div>
 </main>
 <footer>
-  <p class="flinks"><a href="../index.html">الرئيسية</a><i></i><a href="https://wa.me/201005813349" target="_blank" rel="noopener">واتساب</a><i></i><a href="mailto:inaamsamirmuhammed@gmail.com">البريد الإلكتروني</a><i></i><a href="https://www.linkedin.com/in/inaam-samir-el-deeb-b0438221b" target="_blank" rel="noopener">LinkedIn</a></p>
-  <p>© إنعام سمير الديب. هذا الموقع للتعريف فقط وليس إعلانًا أو استشارة قانونية.</p>
+  <p class="flinks"><a href="../index.html" data-home><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a><i></i><a href="https://wa.me/201005813349" target="_blank" rel="noopener"><span data-ar="واتساب" data-en="WhatsApp">واتساب</span></a><i></i><a href="mailto:inaamsamirmuhammed@gmail.com"><span data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span></a><i></i><a href="https://www.linkedin.com/in/inaam-samir-el-deeb-b0438221b" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p data-ar="© إنعام سمير الديب. هذا الموقع للتعريف فقط وليس إعلانًا أو استشارة قانونية." data-en="© Inaam Samir El-Deeb. This site is informational only and is not advertising or legal advice.">© إنعام سمير الديب. هذا الموقع للتعريف فقط وليس إعلانًا أو استشارة قانونية.</p>
 </footer>
+<script>(function(){
+var h=document.documentElement,btn=document.getElementById('lang');
+function pick(){var s=location.search,x=location.hash;
+ if(/[?&]l=en/.test(s))return'en';
+ if(/(^|[#?&])en(&|$)/.test(x))return'en';
+ if(/[?&]l=ar/.test(s))return'ar';
+ try{var v=localStorage.getItem('isd-lang');if(v)return v;}catch(e){}
+ return'ar';}
+function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-'+l+']').forEach(function(e){e.textContent=e.getAttribute('data-'+l);});
+ document.querySelectorAll('.art-body').forEach(function(b){b.hidden=b.getAttribute('lang')!==l;});
+ var t=l==='ar'?h.getAttribute('data-title-ar'):h.getAttribute('data-title-en');
+ if(t)document.title=t;
+ if(btn)btn.textContent=l==='ar'?'EN':'AR';
+ document.querySelectorAll('a[data-home]').forEach(function(a){a.setAttribute('href',l==='ar'?'../index.html':'../index.html#en');});
+ try{localStorage.setItem('isd-lang',l);}catch(e){}}
+set(pick());
+if(btn){btn.addEventListener('click',function(){set(h.lang==='en'?'ar':'en');});}
+})();</script>
 </body>
 </html>
