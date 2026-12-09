@@ -36,6 +36,15 @@
 .areas .grp:first-of-type{margin-top:34px}
 .areas .grp-t{font-size:14px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold2);font-weight:700;margin:0 0 14px}
 .areas .grp .grid .area:last-child{grid-column:auto}
+/* ready article entry */
+.arts .lead{grid-template-columns:1fr;border-top:1px solid var(--navy);margin:0 0 4px}
+.arts .lead li{padding:26px 0 30px;border-bottom:0}
+.arts .lead h3{font-size:25px;line-height:1.45;margin:0;max-width:30em}
+.arts .lead h3 a{color:var(--navy);text-decoration:none;border-bottom:1px solid var(--gold)}
+.arts .lead h3 a:hover{color:var(--gold2)}
+.arts .en-note{font-size:13px;color:var(--gold2);margin:10px 0 0;direction:ltr;text-align:start}
+html[lang=ar] .arts .en-note{display:none}
+@media(max-width:900px){.arts .lead h3{font-size:21px}}
 </style>
 </head>
 <body>
@@ -144,6 +153,12 @@
 <section id="articles" class="arts">
   <div class="wrap">
     <h2 class="rv"  data-ar="مقالات" data-en="Articles">مقالات</h2>
+    <ul class="list lead">
+      <li class="rv">
+        <h3><a href="articles/company-formation.html" data-ar="تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده" data-en="Company Formation: What Must Be Settled Before Signing, and Cannot Be Fixed Afterwards">تأسيس الشركة: ما يُحسم قبل التوقيع ولا يُصلح بعده</a></h3>
+        <p class="en-note">This article is in Arabic.</p>
+      </li>
+    </ul>
     <p class="note rv"  data-ar="قيد الإعداد" data-en="In preparation">قيد الإعداد</p>
     <ul class="list">
       <li class="rv">
