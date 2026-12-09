@@ -113,3 +113,17 @@ footer .flinks i{display:block;width:1px;height:11px;background:rgba(194,161,95,
 /* contact form: inline validation + button row */
 .formerr{color:#b3261e;font-size:14px;margin:0 0 14px;font-weight:600}
 #form .cta{margin-top:6px}
+
+/* experience + articles */
+.exp{background:var(--ivory)}
+.exp h2{margin-bottom:34px}
+.exp .body{display:grid;gap:20px;max-width:72ch}
+.exp .body p{margin:0;font-size:17.5px;line-height:1.9;color:#2b3446}
+.exp .body p:first-child{font-size:19.5px;color:var(--ink)}
+.arts h2{margin-bottom:14px}
+.arts .note{color:var(--gold2);font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin:0 0 44px}
+.arts .list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);column-gap:48px;border-top:1px solid var(--navy)}
+.arts .list li{padding:28px 0 34px;border-bottom:1px solid var(--line)}
+.arts .list h3{font-size:19px;line-height:1.45;margin:0 0 12px;color:var(--navy)}
+.arts .list p{margin:0;color:var(--mut);font-size:15.5px;line-height:1.85}
+@media(max-width:900px){.arts .list{grid-template-columns:1fr}.arts .note{margin-bottom:28px}.exp .body p:first-child{font-size:18px}}
