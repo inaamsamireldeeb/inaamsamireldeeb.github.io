@@ -9,6 +9,26 @@
 <meta property="og:description" content="خدمات قانونية للشركات والعقود، من التأسيس حتى التصفية.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://inaamsamireldeeb.com/">
+<meta property="og:image" content="https://inaamsamireldeeb.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Inaam Samir El-Deeb - corporate and contracts lawyer">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="إنعام سمير الديب | محامية شركات وعقود">
+<meta name="twitter:description" content="خدمات قانونية للشركات والعقود، من التأسيس حتى التصفية.">
+<meta name="twitter:image" content="https://inaamsamireldeeb.com/og-image.jpg">
+<link rel="canonical" href="https://inaamsamireldeeb.com/">
+<link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/">
+<link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/">
+<link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/">
+<meta name="theme-color" content="#0a1630">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 <script>(function(){var l=/en/.test(location.hash)?"en":"ar";var h=document.documentElement;h.lang=l;h.dir=l==="ar"?"rtl":"ltr";})();</script>
 </head>
@@ -30,7 +50,7 @@
     <h1 class="rv"  data-ar="إنعام سمير الديب" data-en="Inaam Samir El-Deeb">إنعام سمير الديب</h1>
     <p class="lead rv"  data-ar="خدمات قانونية للشركات والعقود، من التأسيس حتى التصفية." data-en="Legal services for companies and contracts, from formation to liquidation.">خدمات قانونية للشركات والعقود، من التأسيس حتى التصفية.</p>
     <div class="cta rv">
-      <a class="btn gold" href="#contact"><span  data-ar="احجزي استشارة" data-en="Book a consultation">احجزي استشارة</span></a>
+      <a class="btn gold" href="#contact"><span  data-ar="احجز استشارتك" data-en="Book a consultation">احجز استشارتك</span></a>
       <a class="btn ghost" href="#areas"><span  data-ar="مجالات العمل" data-en="Practice areas">مجالات العمل</span></a>
     </div>
   </div>
@@ -88,13 +108,17 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <p class="kicker rv"><span  data-ar="تواصل" data-en="Contact">تواصل</span></p>
-    <h2 class="rv"  data-ar="احجزي استشارة" data-en="Book a consultation">احجزي استشارة</h2>
+    <h2 class="rv"  data-ar="احجز استشارتك" data-en="Book a consultation">احجز استشارتك</h2>
     <div class="cols">
-      <form id="form" onsubmit="return false" class="rv">
-        <label><span  data-ar="الاسم" data-en="Name">الاسم</span><input type="text" autocomplete="name"></label>
-        <label><span  data-ar="الهاتف" data-en="Phone">الهاتف</span><input type="tel" autocomplete="tel"></label>
-        <label><span  data-ar="الموضوع" data-en="Subject">الموضوع</span><textarea rows="4"></textarea></label>
-        <button class="btn gold" type="button" id="send"><span  data-ar="إرسال بالبريد" data-en="Send by email">إرسال بالبريد</span></button>
+      <form id="form" class="rv" novalidate>
+        <label><span  data-ar="الاسم" data-en="Name">الاسم</span><input type="text" name="name" autocomplete="name"></label>
+        <label><span  data-ar="الهاتف" data-en="Phone">الهاتف</span><input type="tel" name="phone" autocomplete="tel"></label>
+        <label><span  data-ar="الموضوع" data-en="Subject">الموضوع</span><textarea rows="4" name="subject"></textarea></label>
+        <p class="formerr" id="formerr" role="alert" aria-live="polite" hidden></p>
+        <div class="cta">
+          <button class="btn gold" type="button" id="sendwa"><span  data-ar="إرسال على واتساب" data-en="Send on WhatsApp">إرسال على واتساب</span></button>
+          <button class="btn" type="button" id="sendmail"><span  data-ar="إرسال بالبريد" data-en="Send by email">إرسال بالبريد</span></button>
+        </div>
       </form>
       <aside class="rv">
         <p><span  data-ar="أو تواصلي مباشرة." data-en="Or reach out directly.">أو تواصلي مباشرة.</span></p>

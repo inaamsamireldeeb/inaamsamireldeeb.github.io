@@ -109,3 +109,7 @@ footer .flinks a{color:#d5dbea;text-decoration:none;font-size:13px}
 footer .flinks a:hover{color:var(--gold)}
 footer .flinks i{display:block;width:1px;height:11px;background:rgba(194,161,95,.5)}
 @media(min-width:1001px){.areas .grid .area:last-child{grid-column:1/-1}}
+
+/* contact form: inline validation + button row */
+.formerr{color:#b3261e;font-size:14px;margin:0 0 14px;font-weight:600}
+#form .cta{margin-top:6px}
