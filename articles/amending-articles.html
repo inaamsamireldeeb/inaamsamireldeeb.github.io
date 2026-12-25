@@ -42,12 +42,25 @@
 </style>
 </head>
 <body>
-<header class="top">
-  <a class="brand" href="../index.html" data-home><span class="mono">ISD</span><span data-ar="إنعام سمير الديب" data-en="Inaam Samir El-Deeb">إنعام سمير الديب</span></a>
-  <nav>
-    <a href="../index.html" data-home><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a>
-    <a href="../index.html#areas"><span data-ar="مجالات العمل" data-en="Practice areas">مجالات العمل</span></a>
-    <a href="../index.html#contact"><span data-ar="تواصل" data-en="Contact">تواصل</span></a>
+<header class="top" id="top">
+  <a class="brand" href="../index.html" data-nav="../index.html"><span class="mono">ISD</span><span  data-ar="إنعام سمير الديب" data-en="Inaam Samir El-Deeb">إنعام سمير الديب</span></a>
+  <button class="menubtn" id="menubtn" type="button" aria-expanded="false" aria-controls="mainnav"><i aria-hidden="true"></i><span  data-ar="القائمة" data-en="Menu">القائمة</span></button>
+  <nav class="mainnav" id="mainnav">
+    <a href="../index.html" data-nav="../index.html"><span data-ar="الرئيسية" data-en="Home">الرئيسية</span></a>
+    <a href="../how-we-work.html" data-nav="../how-we-work.html"><span data-ar="كيف نعمل" data-en="How we work">كيف نعمل</span></a>
+    <div class="hasmenu">
+      <button class="navlink" type="button" aria-expanded="false" aria-controls="subareas"><span data-ar="مجالات العمل" data-en="Practice areas">مجالات العمل</span><i class="caret" aria-hidden="true"></i></button>
+      <div class="submenu" id="subareas">
+        <a href="../services.html?g=grp-formation" data-nav="../services.html?g=grp-formation"><span data-ar="التأسيس والتراخيص" data-en="Formation &amp; Licensing">التأسيس والتراخيص</span></a>
+        <a href="../services.html?g=grp-contracts" data-nav="../services.html?g=grp-contracts"><span data-ar="العقود والصفقات" data-en="Contracts &amp; Transactions">العقود والصفقات</span></a>
+        <a href="../services.html?g=grp-governance" data-nav="../services.html?g=grp-governance"><span data-ar="الحوكمة والامتثال" data-en="Governance &amp; Compliance">الحوكمة والامتثال</span></a>
+        <a href="../services.html?g=grp-disputes" data-nav="../services.html?g=grp-disputes"><span data-ar="المنازعات والبحث القانوني" data-en="Dispute Resolution &amp; Legal Research">المنازعات والبحث القانوني</span></a>
+        <a href="../services.html?g=grp-foreign" data-nav="../services.html?g=grp-foreign"><span data-ar="خدمات إضافية للأجانب" data-en="Additional services for foreign clients">خدمات إضافية للأجانب</span></a>
+      </div>
+    </div>
+    <a href="../about.html" data-nav="../about.html"><span data-ar="نبذة" data-en="About">نبذة</span></a>
+    <a href="../articles/" data-nav="../articles/"><span data-ar="المقالات" data-en="Articles">المقالات</span></a>
+    <a href="../contact.html" data-nav="../contact.html"><span data-ar="تواصل" data-en="Contact">تواصل</span></a>
   </nav>
   <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
 </header>
@@ -123,11 +136,12 @@ function set(l){h.lang=l;h.dir=l==='ar'?'rtl':'ltr';
  var t=l==='ar'?h.getAttribute('data-title-ar'):h.getAttribute('data-title-en');
  if(t)document.title=t;
  if(btn)btn.textContent=l==='ar'?'EN':'AR';
- document.querySelectorAll('a[data-home]').forEach(function(a){a.setAttribute('href',l==='ar'?'../index.html':'../index.html#en');});
+ document.querySelectorAll('a[data-nav]').forEach(function(a){var b=a.getAttribute('data-nav');a.setAttribute('href',l==='en'?b+'#en':b);});
  try{localStorage.setItem('isd-lang',l);}catch(e){}}
 set(pick());
 if(btn){btn.addEventListener('click',function(){set(h.lang==='en'?'ar':'en');});}
 })();</script>
+<script src="../nav.js"></script>
 </body>
 </html>
 
