@@ -217,3 +217,48 @@ html[lang=en] .entry-grid a{font-family:Georgia,"Times New Roman","Liberation Se
  .hasmenu.on .submenu{display:block}
  .submenu a{font-size:15.5px;padding:13px 4px}
 }
+/* ===== mobile: the same menu, visible, no hamburger ===== */
+@media(max-width:900px){
+ .menubtn{display:none}
+ .top{padding:12px 14px 0;gap:8px;flex-wrap:wrap;align-items:center;top:16px}
+ .top .mainnav{display:grid;grid-template-columns:repeat(3,1fr);order:9;width:100%;margin:8px 0 0;padding:4px 0 6px;border-top:1px solid rgba(194,161,95,.45);background:none}
+ .top .mainnav>a,.top .mainnav .navlink{font-size:14px;padding:11px 6px;width:auto;justify-content:flex-start;border-bottom:0;line-height:1.3}
+ .top .mainnav>a.active::after,.top .mainnav .navlink.active::after{display:block;inset-inline:6px;bottom:4px;height:2px}
+ .hasmenu{position:static}
+ .submenu{position:absolute;inset-inline:0;top:100%;min-width:0;border:1px solid rgba(194,161,95,.5);border-top:0;background:#0b1a38;box-shadow:0 16px 34px rgba(4,10,25,.6);padding:6px;display:none}
+ .hasmenu.on .submenu{display:block}
+ .submenu a{font-size:14.5px;padding:12px 14px}
+ .page-hero{padding-top:188px}
+}
+
+/* ===== side menu panel ===== */
+.top .menubtn{display:inline-flex;align-items:center;gap:9px;order:3;margin-inline-start:auto;background:none;border:1px solid var(--gold);color:var(--gold);padding:8px 14px;font:inherit;font-size:14px;line-height:1;cursor:pointer;letter-spacing:.02em}
+.top .menubtn:hover{background:rgba(194,161,95,.14)}
+.menubtn i{display:block;width:16px;height:1.5px;background:currentColor;position:relative}
+.menubtn i::before,.menubtn i::after{content:"";position:absolute;inset-inline:0;height:1.5px;background:currentColor}
+.menubtn i::before{top:-5px}.menubtn i::after{top:5px}
+.top .lang{order:4;margin-inline-start:0}
+.sidewrap{position:fixed;inset:0;z-index:80}
+.sidewrap[hidden]{display:none}
+.sideback{position:absolute;inset:0;background:rgba(4,9,20,.6);opacity:0;transition:opacity .28s ease}
+.sidewrap.open .sideback{opacity:1}
+.sidemenu{position:absolute;inset-block:0;inset-inline-start:0;width:min(88vw,430px);max-width:100%;background:linear-gradient(165deg,#0e2044 0%,#0a1730 55%,#060d1f 100%);color:#fff;box-shadow:0 0 70px rgba(0,0,0,.55);padding:26px 30px 40px;overflow-y:auto;transform:translateX(-102%);transition:transform .34s cubic-bezier(.22,.8,.24,1)}
+html[dir="rtl"] .sidemenu{transform:translateX(102%)}
+.sidewrap.open .sidemenu{transform:translateX(0)}
+.sideclose{position:absolute;top:16px;inset-inline-end:16px;width:40px;height:40px;display:grid;place-items:center;background:none;border:1px solid rgba(194,161,95,.5);color:var(--gold);font-size:22px;line-height:1;cursor:pointer}
+.sideclose:hover{background:rgba(194,161,95,.14)}
+.sidenav{display:flex;flex-direction:column;margin-top:52px}
+.sidelink{display:block;color:#e9edf7;text-decoration:none;font-family:inherit;font-size:25px;font-weight:700;line-height:1.25;padding:13px 0;border-bottom:1px solid rgba(194,161,95,.16)}
+.sidelink:hover,.sidelink.active{color:var(--gold)}
+.sidesub{display:flex;flex-direction:column;padding:8px 0 12px;border-bottom:1px solid rgba(194,161,95,.16)}
+.sidesub a{color:#b9c4da;text-decoration:none;font-size:15.5px;line-height:1.4;padding:7px 0;padding-inline-start:16px;position:relative}
+.sidesub a::before{content:"";position:absolute;inset-inline-start:0;top:50%;width:6px;height:1px;background:rgba(194,161,95,.6)}
+.sidesub a:hover{color:var(--gold)}
+body.sideopen{overflow:hidden}
+@media(max-width:900px){
+ .sidemenu{width:86vw;padding:20px 22px 32px}
+ .sidenav{margin-top:44px}
+ .sidelink{font-size:21px;padding:12px 0}
+ .sidesub a{font-size:14.5px}
+ .top .menubtn{padding:7px 11px;font-size:13px;gap:8px}
+}
