@@ -1,11 +1,13 @@
 (function(){
   var html=document.documentElement, btn=document.getElementById('lang');
-  var AR_TITLE='إنعام سمير الديب | محامية شركات وعقود';
-  var EN_TITLE='Inaam Samir El-Deeb | Corporate & Commercial Lawyer';
-  var AR_DESC='إنعام سمير الديب، محامية شركات وعقود: تأسيس الشركات وتعديلها وتصفيتها، العقود التجارية بالعربية والإنجليزية، والامتثال القانوني.';
-  var EN_DESC='Inaam Samir El-Deeb, corporate & commercial lawyer: company formation, amendments, governance and liquidation, commercial contracts in Arabic and English, and legal compliance.';
+  var AR_TITLE=html.getAttribute('data-title-ar')||'إنعام سمير الديب | محامية شركات وعقود';
+  var EN_TITLE=html.getAttribute('data-title-en')||'Inaam Samir El-Deeb | Corporate & Commercial Lawyer';
+  var AR_DESC=html.getAttribute('data-desc-ar')||'إنعام سمير الديب، محامية شركات وعقود: تأسيس الشركات وتعديلها وتصفيتها، العقود التجارية بالعربية والإنجليزية، والامتثال القانوني.';
+  var EN_DESC=html.getAttribute('data-desc-en')||'Inaam Samir El-Deeb, corporate & commercial lawyer: company formation, amendments, governance and liquidation, commercial contracts in Arabic and English, and legal compliance.';
   function set(l){
     html.lang=l;html.dir=l==='ar'?'rtl':'ltr';
+    document.querySelectorAll('a[data-nav]').forEach(function(a){var b=a.getAttribute('data-nav');a.setAttribute('href',l==='en'?b+'#en':b);});
+    try{history.replaceState(null,'',location.pathname+location.search+(l==='en'?'#en':''));}catch(e){}
     document.querySelectorAll('[data-'+l+']').forEach(function(e){
       var t=e.getAttribute('data-'+l);
       e.textContent=t;
