@@ -1,51 +1,39 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://inaamsamireldeeb.com/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/about.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/services.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/how-we-work.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/contact.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/legal-entity.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/cybercrimes.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/cybersecurity.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/termination-clauses.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/amending-articles.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
-  <url>
-    <loc>https://inaamsamireldeeb.com/articles/data-protection.html</loc>
-    <lastmod>2026-12-25</lastmod>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://inaamsamireldeeb.com/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/"/></url>
+<url><loc>https://inaamsamireldeeb.com/about.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/about.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/about.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/about.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/about.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/about.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/about.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/about.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/how-we-work.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/how-we-work.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/how-we-work.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/how-we-work.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/how-we-work.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/how-we-work.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/how-we-work.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/how-we-work.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/contact.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/contact.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/contact.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/contact.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/contact.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/contact.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/contact.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/privacy.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/privacy.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/privacy.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/privacy.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/privacy.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/privacy.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/privacy.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/legal-entity.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/legal-entity.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/legal-entity.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/legal-entity.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/legal-entity.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/legal-entity.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/legal-entity.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/legal-entity.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/cybercrimes.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/cybercrimes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/cybercrimes.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/cybercrimes.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/cybercrimes.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/cybercrimes.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/cybercrimes.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/cybercrimes.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/cybersecurity.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/cybersecurity.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/cybersecurity.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/cybersecurity.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/cybersecurity.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/cybersecurity.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/cybersecurity.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/cybersecurity.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/termination-clauses.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/termination-clauses.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/termination-clauses.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/termination-clauses.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/termination-clauses.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/termination-clauses.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/termination-clauses.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/termination-clauses.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/amending-articles.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/amending-articles.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/amending-articles.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/amending-articles.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/amending-articles.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/amending-articles.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/amending-articles.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/amending-articles.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/articles/data-protection.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/data-protection.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/data-protection.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/data-protection.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/articles/data-protection.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/articles/data-protection.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/articles/data-protection.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/articles/data-protection.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services/company-formation.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/company-formation.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/company-formation.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/company-formation.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services/company-formation.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/company-formation.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/company-formation.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/company-formation.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services/company-amendments.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/company-amendments.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/company-amendments.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/company-amendments.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services/company-amendments.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/company-amendments.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/company-amendments.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/company-amendments.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services/commercial-contracts.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/commercial-contracts.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/commercial-contracts.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/commercial-contracts.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services/commercial-contracts.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/commercial-contracts.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/commercial-contracts.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/commercial-contracts.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services/corporate-governance.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/corporate-governance.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/corporate-governance.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/corporate-governance.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services/corporate-governance.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/corporate-governance.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/corporate-governance.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/corporate-governance.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/services/data-protection.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/data-protection.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/data-protection.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/data-protection.html"/></url>
+<url><loc>https://inaamsamireldeeb.com/en/services/data-protection.html</loc><xhtml:link rel="alternate" hreflang="ar" href="https://inaamsamireldeeb.com/services/data-protection.html"/><xhtml:link rel="alternate" hreflang="en" href="https://inaamsamireldeeb.com/en/services/data-protection.html"/><xhtml:link rel="alternate" hreflang="x-default" href="https://inaamsamireldeeb.com/services/data-protection.html"/></url>
 </urlset>
