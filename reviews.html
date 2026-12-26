@@ -39,7 +39,7 @@
 .thanks:target{display:block}
 .stars-field{border:0;padding:0;margin:0;min-width:0;align-items:flex-start}
 .stars{display:inline-flex;flex-direction:row-reverse;justify-content:flex-end;gap:.3rem;direction:ltr;padding:.2rem 0}
-.stars input{position:absolute;width:1px;height:1px;opacity:0;pointer-events:none}
+.stars input{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;opacity:0;pointer-events:none}
 .stars label{font-size:2.1rem;line-height:1;color:var(--field-line);cursor:pointer;padding:0 .1rem;transition:color .15s}
 .stars label:hover,.stars label:hover~label,.stars input:checked+label,.stars input:checked~label{color:var(--gold)}
 .stars input:focus-visible+label{outline:2px solid var(--navy);outline-offset:2px}
