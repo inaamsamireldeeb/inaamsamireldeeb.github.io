@@ -46,6 +46,13 @@
 .field label.check{display:flex;align-items:flex-start;gap:.6rem;font-weight:400;line-height:1.65;cursor:pointer}
 .check input{flex:0 0 auto;width:1.15rem;height:1.15rem;accent-color:var(--navy);margin:.25rem 0 0}
 .empty{margin:0;padding:1.1rem 1.25rem;border:1px dashed var(--line-warm);border-radius:var(--radius);background:var(--white);color:var(--muted)}
+.review{background:var(--white);border:1px solid var(--line-warm);border-inline-start:2px solid var(--gold);border-radius:var(--radius);padding:var(--s5)}
+.review blockquote{margin:0}
+.review blockquote p{margin:0 0 var(--s3)}
+.review blockquote p:last-child{margin-bottom:0}
+.review-by{display:flex;flex-wrap:wrap;align-items:baseline;gap:.4rem var(--s3);margin:var(--s4) 0 0;font-size:var(--fs-small);color:var(--muted)}
+.review-by .who{color:var(--navy);font-weight:var(--w-strong)}
+.review-stars{color:var(--gold);letter-spacing:.12em}
 </style>
 </head>
 <body class="" data-copied="تم النسخ" data-copyfail="تعذّر النسخ، يرجى النسخ يدويًا">
@@ -83,7 +90,12 @@
 </div></section>
 <section class="sec" aria-labelledby="reviews-h"><div class="wrap narrow">
 <h2 id="reviews-h">آراء منشورة</h2>
-<p class="empty">ستظهر آراء العملاء هنا بعد الموافقة على نشرها.</p>
+<figure class="review">
+<blockquote><p>تجربتي مع الدكتورة إنعام سمير الديب كانت ممتازة. ساعدتني في الاستحواذ على شركة تعمل في مجال الاستيراد والتصدير، وكانت بالفعل تمتلك بطاقة استيرادية، وتم إنهاء جميع إجراءات الاستحواذ ونقل الملكية في وقت وجيز وبطريقة قانونية واحترافية.</p>
+<p>كما قامت بتأسيس شركة أخرى ليا في مجال المقاولات العامة والتشييد والبناء، وإنهاء إجراءات التسجيل باتحاد مقاولي التشييد والبناء.</p>
+<p>بشكرها على سرعة الإنجاز والاهتمام والمتابعة في كل خطوة، وبالتأكيد مش هيكون ده آخر تعامل بينا. أنصح جدًا بالتعامل معاها.</p></blockquote>
+<figcaption class="review-by"><span class="who">كريم محمود</span><span class="review-stars" aria-hidden="true">★★★★★</span><span class="sr">خمس نجوم من خمس</span></figcaption>
+</figure>
 </div></section>
 <section class="sec sec-ivory" aria-labelledby="form-h"><div class="wrap narrow">
 <h2 id="form-h">اكتب رأيك</h2>
