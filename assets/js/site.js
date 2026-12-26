@@ -11,6 +11,32 @@
   const totop = $('[data-totop]');
   const menuBtn = $('[data-menubtn]');
   const nav = $('[data-nav]');
+  if (nav) {
+    const navList = $('.nav-list', nav);
+    const english = location.pathname === '/en' || location.pathname.startsWith('/en/');
+    const reviewsHref = english ? '/en/reviews.html' : '/reviews.html';
+    if (navList && !$$('a', navList).some((a) => a.getAttribute('href') === reviewsHref)) {
+      const item = document.createElement('li');
+      const link = document.createElement('a');
+      const icon = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+      item.append(link);
+      link.className = 'navlink';
+      link.href = reviewsHref;
+      link.textContent = english ? 'Client Reviews' : 'آراء العملاء';
+      if (location.pathname === reviewsHref) link.setAttribute('aria-current', 'page');
+      icon.setAttribute('class', 'ico nav-ico');
+      icon.setAttribute('viewBox', '0 0 24 24');
+      icon.setAttribute('aria-hidden', 'true');
+      icon.setAttribute('focusable', 'false');
+      path.setAttribute('d', 'M12 3.5l2.6 5.3 5.9.9-4.3 4.2 1 5.9-5.2-2.8-5.2 2.8 1-5.9-4.3-4.2 5.9-.9z');
+      icon.append(path);
+      link.prepend(icon);
+      const position = $$('a', navList).find((a) => a.getAttribute('href') === (english ? '/en/how-we-work.html' : '/how-we-work.html'));
+      if (position && position.parentElement) position.parentElement.after(item);
+      else navList.append(item);
+    }
+  }
   const sub = $('[data-sub]');
   const subBtn = $('[data-subbtn]');
   const desktop = matchMedia('(min-width: 1180px)');
